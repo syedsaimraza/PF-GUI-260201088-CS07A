@@ -123,7 +123,7 @@ int main() {
         DrawText(themeText.c_str(), 54, 84, 28, SKYBLUE);
 
         // 3. Pixel Art Canvas Box (Left)
-        DrawRectangle(36, 137, 620, 550, Color{255, 105, 180, 255});
+        DrawRectangle(36, 137, 620, 550, Color{{30, 60, 120, 255});
         DrawRectangleLines(36, 137, 620, 550, GRAY);
         DrawText("24x24 PIXEL ART CANVAS", 54, 150, 20, LIGHTGRAY);
 
